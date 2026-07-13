@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Deva M
 
-## Machine Learning Engineer | AI Workflow Automation | Python Developer
+## Aspiring Machine Learning Engineer | Python | AI Workflow Automation
 
 Welcome to my GitHub!
 
@@ -13,11 +13,12 @@ I'm passionate about building intelligent applications that solve real-world bus
 ## 👨‍💻 About Me
 
 - 💼 IT Supervisor at The Raintree Hotels, Chennai
-- 🤖 Learning Machine Learning & AI
+- 📚 Currently building end-to-end Machine Learning projects using Python and Scikit-learn
 - 🐍 Python Developer
 - 📊 Interested in Data Science and Predictive Analytics
 - 🔄 Building AI Automation using n8n and Docker
 - 🏨 Hospitality Technology Professional
+- 
 
 ---
 
@@ -50,12 +51,20 @@ I'm passionate about building intelligent applications that solve real-world bus
 
 ## 🚀 Current Projects
 
-- 🏨 Hotel Booking Cancellation Prediction & Business Insights using Machine Learning *(In Progress)*
-- 🤖 AI Hotel Concierge (Emma)
-- 📈 Machine Learning Portfolio
+🏨 Hotel Booking Cancellation Prediction
+• Predict booking cancellations using Machine Learning
+• Business Insights and Predictive Analytics
+• Python | Pandas | Scikit-learn | Matplotlib
 
 ---
+## 🌱 Currently Learning
 
+- Machine Learning
+- Feature Engineering
+- Model Evaluation
+- Deep Learning
+  
+---
 ## 📫 Connect with Me
 
 📧 Email: devadeva2803@gmail.com
