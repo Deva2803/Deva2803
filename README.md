@@ -58,7 +58,7 @@ I'm passionate about building intelligent applications that solve real-world bus
 
 ## 📫 Connect with Me
 
-📧 Email: deva2803@gmail.com
+📧 Email: devadeva2803@gmail.com
 
 🔗 LinkedIn: *(Updating Soon)*
 
