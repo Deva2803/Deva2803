@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi there! 👋 I'm Deva M
 
-<!--
-**Deva2803/Deva2803** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Machine Learning Engineer | AI Workflow Automation | Python Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have 5+ years of experience in Enterprise IT within the Hospitality industry and am now transitioning into Artificial Intelligence and Machine Learning.
+
+I'm passionate about building intelligent applications that solve real-world business problems.
+
+---
+
+## 👨‍💻 About Me
+
+- 💼 IT Supervisor at The Raintree Hotels, Chennai
+- 🤖 Learning Machine Learning & AI
+- 🐍 Python Developer
+- 📊 Interested in Data Science and Predictive Analytics
+- 🔄 Building AI Automation using n8n and Docker
+- 🏨 Hospitality Technology Professional
+
+---
+
+## 🛠 Skills
+
+### Programming
+- Python
+- SQL
+- JavaScript (Basic)
+
+### Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+### AI & Automation
+- n8n
+- Docker
+- REST APIs
+- Webhooks
+
+### Tools
+- Google Colab
+- VS Code
+- GitHub
+
+---
+
+## 🚀 Current Projects
+
+- 🏨 Hotel Booking Cancellation Prediction & Business Insights using Machine Learning *(In Progress)*
+- 🤖 AI Hotel Concierge (Emma)
+- 📈 Machine Learning Portfolio
+
+---
+
+## 📫 Connect with Me
+
+📧 Email: deva2803@gmail.com
+
+🔗 LinkedIn: *(Updating Soon)*
+
+---
+
+⭐ Thank you for visiting my profile!
