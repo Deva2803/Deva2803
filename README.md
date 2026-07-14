@@ -18,7 +18,7 @@ I'm passionate about building intelligent applications that solve real-world bus
 - 📊 Interested in Data Science and Predictive Analytics
 - 🔄 Building AI Automation using n8n and Docker
 - 🏨 Hospitality Technology Professional
-- 
+  
 
 ---
 
@@ -51,10 +51,11 @@ I'm passionate about building intelligent applications that solve real-world bus
 
 ## 🚀 Current Projects
 
-🏨 Hotel Booking Cancellation Prediction
-• Predict booking cancellations using Machine Learning
-• Business Insights and Predictive Analytics
-• Python | Pandas | Scikit-learn | Matplotlib
+### 🏨 Hotel Booking Cancellation Prediction
+
+- Predict hotel booking cancellations using Machine Learning.
+- Perform business insights and predictive analytics.
+- Technologies: Python, Pandas, Scikit-learn, Matplotlib.
 
 ---
 ## 🌱 Currently Learning
@@ -63,6 +64,9 @@ I'm passionate about building intelligent applications that solve real-world bus
 - Feature Engineering
 - Model Evaluation
 - Deep Learning
+- Docker
+- Flask/FastAPI
+- MLOps
   
 ---
 ## 📫 Connect with Me
