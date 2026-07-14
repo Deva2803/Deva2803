@@ -6,7 +6,7 @@ Welcome to my GitHub!
 
 I have 5+ years of experience in Enterprise IT within the Hospitality industry and am now transitioning into Artificial Intelligence and Machine Learning.
 
-I'm passionate about building intelligent applications that solve real-world business problems.
+I'm passionate about applying Machine Learning and AI to solve real-world business problems, particularly in the hospitality industry, by combining my enterprise IT experience with modern data-driven solutions.
 
 ---
 
